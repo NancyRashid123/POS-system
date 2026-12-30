@@ -91,7 +91,14 @@ npm run preview
 
 ## 🔑 Demo Accounts
 
-<!-- TODO: add demo Admin / Cashier credentials here if the live demo allows it -->
+Use the following credentials to explore the application:
+
+| Role | Email | Password |
+|---|---|---|
+| Admin | Admin@icloud.com | Admin@123 |
+| Cashier | cashier@icloud.com | Admin@123 |
+
+**Note:** These are shared demo accounts provided for testing the application.
 
 ## ☁️ Deployment
 
